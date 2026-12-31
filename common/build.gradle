@@ -1,0 +1,7 @@
+architectury {
+    common(rootProject.enabled_platforms.split(","))
+}
+
+dependencies {
+    // 通用模块：net.minecraft / gson 等由 Minecraft 提供，无需额外声明。
+}

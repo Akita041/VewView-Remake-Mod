@@ -1,0 +1,10 @@
+{
+  "key.vexview.scoreboard": "切换记分板",
+  "key.vexview.category": "VexView-Remake",
+  "menu.vexview.website": "服务器官网",
+  "key.vexview.cursor": "操作 HUD 按钮",
+  "screen.vexview.open_url.title": "要打开这个网址吗？",
+  "screen.vexview.open_url.open": "打开",
+  "screen.vexview.open_url.cancel": "取消",
+  "screen.vexview.open_url.screen": "打开网址"
+}

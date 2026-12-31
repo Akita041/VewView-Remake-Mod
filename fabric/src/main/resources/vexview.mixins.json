@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "lk.vexview.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GuiHudMixin",
+    "AirHudMixin",
+    "BossOverlayMixin",
+    "ChatCaptureMixin",
+    "ToastHudMixin",
+    "KeyboardHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.5"
+}

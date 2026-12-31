@@ -1,0 +1,10 @@
+{
+  "key.vexview.scoreboard": "Toggle Scoreboard",
+  "key.vexview.category": "VexView-Remake",
+  "menu.vexview.website": "Server Website",
+  "key.vexview.cursor": "Interact with HUD buttons",
+  "screen.vexview.open_url.title": "Open this URL?",
+  "screen.vexview.open_url.open": "Open",
+  "screen.vexview.open_url.cancel": "Cancel",
+  "screen.vexview.open_url.screen": "Open URL"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "vexview_remake",
+  "version": "1.0.1",
+  "name": "VexView-Remake",
+  "description": "VexView-Remake client-side mod (GUI / HUD / tag / scoreboard / effects rendering).",
+  "authors": [
+    "LK520",
+    "32313qee"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["vexview.mixins.json"],
+  "entrypoints": {
+    "client": [
+      "lk.vexview.fabric.VexViewFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}

@@ -1,0 +1,50 @@
+plugins {
+    id "com.github.johnrengelman.shadow"
+}
+
+architectury {
+    platformSetupLoomIde()
+    neoForge()
+}
+
+// Compile shared GUI hooks against each loader's own mappings.
+sourceSets.main.java.srcDir rootProject.file('common/src/mixin/java')
+
+configurations {
+    common
+    shadowCommon
+    compileClasspath.extendsFrom common
+    runtimeClasspath.extendsFrom common
+    developmentNeoForge.extendsFrom common
+}
+
+loom {
+    runs {
+        client {
+            client()
+            runDir = "run"
+        }
+        server {
+            server()
+            runDir = "run"
+        }
+    }
+}
+
+dependencies {
+    neoForge "net.neoforged:neoforge:${rootProject.neo_version}"
+    // Mixin 注解（GuiHudMixin 在 neoforge 模块）
+    compileOnly "org.spongepowered:mixin:0.8.5"
+
+    common(project(path: ":common", configuration: "namedElements")) { transitive false }
+    shadowCommon(project(path: ":common", configuration: "transformProductionNeoForge")) { transitive false }
+}
+
+shadowJar {
+    configurations = [project.configurations.shadowCommon]
+    archiveClassifier = "dev-shadow"
+}
+
+remapJar {
+    input.set shadowJar.archiveFile
+}

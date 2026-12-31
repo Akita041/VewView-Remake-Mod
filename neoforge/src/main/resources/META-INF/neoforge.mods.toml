@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "vexview_remake"
+version = "1.0.1"
+displayName = "VexView-Remake"
+description = "VexView-Remake client-side mod (GUI / HUD / tag / scoreboard / effects rendering)."
+authors = "LK520, 32313qee"
+
+[[dependencies.vexview_remake]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.248,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.vexview_remake]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "vexview.mixins.json"
